@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notch: Cooking Stage Timer — one button for every stage of the cook</title>
+  <meta name="description" content="Notch is a cooking stage timer for iPhone, iPad and Apple Watch. One big button marks the end of each stage; review the cook afterwards, save it as a recipe and cook it again with a countdown for every stage.">
+  <meta name="theme-color" content="#0E0E0F" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F4F1EC" media="(prefers-color-scheme: light)">
+  <meta property="og:title" content="Notch: Cooking Stage Timer">
+  <meta property="og:description" content="One big button for every stage of the cook. Review it afterwards, save it as a recipe, cook it again stage by stage.">
+  <meta property="og:image" content="https://kozlovskyaid.github.io/notch-site/icon.png">
+  <meta property="og:url" content="https://kozlovskyaid.github.io/notch-site/">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="32" height="32">Notch</a>
+    <nav class="topnav" aria-label="Site">
+      <a class="hide-sm" href="#how">How it works</a>
+      <a class="hide-sm" href="#features">Features</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div class="hero-copy">
+        <img class="app-icon" src="icon.png" alt="Notch app icon: a bar of grey stages with an orange current stage and a white tick" width="96" height="96">
+        <p class="eyebrow">For iPhone, iPad and Apple Watch</p>
+        <h1>Notch<span class="sub">Cooking Stage Timer</span></h1>
+        <p class="lead">One big button marks the end of every stage of the cook. Afterwards, name the stages, pin photos to the moments they were taken, and cook it again from your own recipe — with a countdown for every stage.</p>
+        <div class="cta-row">
+          <span class="pill pill-accent">Coming soon to the App Store</span>
+          <a class="pill pill-quiet" href="#how">How it works</a>
+        </div>
+        <p class="platforms"><span>iOS 26 · iPadOS 26 · watchOS 26 ·</span> <span>Works offline ·</span> <span>No account needed</span></p>
+      </div>
+
+      <figure class="devices" aria-label="Live demo of Notch on iPhone and Apple Watch">
+        <div class="phone">
+          <div class="phone-body">
+            <div class="screen" id="demo">
+              <div class="island" aria-hidden="true"></div>
+              <div class="statusbar num" aria-hidden="true"><span data-clock>19:21</span><svg width="27" height="13" viewBox="0 0 27 13"><rect x="0.5" y="0.5" width="23" height="12" rx="3.5" fill="none" stroke="#F5F5F2" stroke-opacity="0.45"/><rect x="2" y="2" width="17" height="9" rx="2" fill="#F5F5F2"/><rect x="25" y="4.5" width="1.6" height="4" rx="0.8" fill="#F5F5F2" fill-opacity="0.45"/></svg></div>
+
+              <div class="ph-head">
+                <button class="chip" type="button" data-pause aria-label="Pause">
+                  <svg data-pause-icon width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+                  <span data-pause-label>Pause</span>
+                </button>
+                <div class="ph-title"><b data-mode>No recipe</b><span class="num">Cook Dec 2, 19:12</span></div>
+                <span class="chip" aria-hidden="true"><span class="stop-glyph"></span>Stop</span>
+              </div>
+
+              <div class="bar" role="img" data-bar-label aria-label="Stages">
+                <div class="bar-track" data-segs></div>
+                <div data-pins></div>
+              </div>
+              <div class="bar-meta num"><span data-stage-n>Stage 4</span><span data-photo-n>photo · 2</span></div>
+
+              <div class="timers">
+                <div class="total num" role="timer" data-total>8:05</div>
+                <div class="since-row">
+                  <span class="since num" role="timer" data-since>0:26</span>
+                  <span class="since-label" data-since-label>since notch 4</span>
+                </div>
+              </div>
+
+              <div class="rows-head" aria-hidden="true"><span>Stages</span><span>length</span></div>
+              <div class="rows" data-rows></div>
+
+              <div class="toast" data-toast role="status" aria-live="polite">
+                <span class="toast-text num" data-toast-text></span>
+                <button type="button" data-back="5">−5 s</button>
+                <button type="button" data-back="10">−10 s</button>
+                <button type="button" class="undo" data-undo>Undo</button>
+              </div>
+
+              <div class="actions">
+                <button class="photo-btn" type="button" data-photo aria-label="Take a photo">
+                  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h1.8l1.4-2h6.6l1.4 2h1.8A2.5 2.5 0 0 1 21 8.5v9A2.5 2.5 0 0 1 18.5 20h-13A2.5 2.5 0 0 1 3 17.5z"/><circle cx="12" cy="12.5" r="3.6"/></svg>
+                  <span>Photo</span>
+                </button>
+                <button class="notch-btn" type="button" data-notch>
+                  <b>Notch</b>
+                  <span class="num" data-notch-hint>mark stage 5</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="watch">
+          <div class="watch-body">
+            <div class="wscreen" id="wdemo">
+              <div class="w-head">
+                <span class="tot"><span class="num" data-wtotal>4:29</span><small>total</small></span>
+                <span class="clock num" data-clock>19:21</span>
+                <span class="w-stop" aria-hidden="true"><i></i></span>
+              </div>
+              <div class="ring" role="img" data-ring-label aria-label="Recipe stages">
+                <div class="ring-bg" data-ring></div>
+                <div class="ring-hole"></div>
+                <div class="ring-tick" data-tick aria-hidden="true"><i></i></div>
+                <div class="ring-center" aria-hidden="true">
+                  <span class="cap" data-wcap>in</span>
+                  <span class="big num" data-wbig>1:12</span>
+                  <span class="small num" data-wsmall>0:55 of 2:07</span>
+                </div>
+              </div>
+              <span class="w-stage" data-wstage>2 · Steak in</span>
+              <button class="w-btn" type="button" data-wnotch>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="14" r="2.4"/><path d="M7.8 9.8a6 6 0 0 1 8.4 0M5 7a10 10 0 0 1 14 0"/></svg>
+                <span><b data-wbtn>Notch</b><span data-wsub>next: Flip</span></span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <figcaption class="visually-hidden">The iPhone shows a cook in progress: total time, time since the last notch, a bar of stages and the Notch button. The watch shows a recipe counting down the current stage on a ring. Both are a live demo; the buttons work.</figcaption>
+      </figure>
+    </div>
+
+    <section id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Cook first. Tidy up after.</h2>
+          <p>While the pan is hot there is one thing to do: tap Notch when a stage ends. Everything else waits until you have eaten.</p>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <div class="step-n">1</div>
+            <h3>Cook and notch</h3>
+            <p>Tap Start, then Notch whenever a stage ends — the steak goes in, you flip it, it comes out to rest. The total time is big; the time since the last notch sits dim beneath it. The bar of stages re-proportions as you cook.</p>
+            <div class="mini" aria-hidden="true">
+              <div class="mini-bar"><i style="flex:214;background:var(--seg-a)"></i><i style="flex:127;background:var(--seg-b)"></i><i style="flex:118;background:var(--seg-a)"></i><i style="flex:46;background:var(--seg-b)"></i><i style="flex:89;background:var(--seg-a)"></i><i style="flex:120;background:var(--accent)"></i></div>
+              <div class="mini-cap num"><span>Stage 6</span><span>11:54</span></div>
+            </div>
+          </article>
+          <article class="step">
+            <div class="step-n">2</div>
+            <h3>Review the cook</h3>
+            <p>Stop saves the cook at once. Add a photo of the dish now or later, and fill in the rest after the meal: name the stages, pin photos to the moments they were taken, leave a comment for next time. Notch can remind you in 30 minutes.</p>
+            <div class="mini plan-cmp" aria-hidden="true">
+              <div class="lbl"><span>3 · Flip</span><b class="num">1:58</b></div>
+              <div class="lbl"><span>“Crust a bit dark — flip sooner”</span><span></span></div>
+            </div>
+          </article>
+          <article class="step">
+            <div class="step-n">3</div>
+            <h3>Cook it again</h3>
+            <p>Save the cook as a recipe and choose Cook from recipe next time: every stage counts down, and the Notch button tells you what comes next. Want it a little different? Propose a variation — new stage lengths beside the original, not on top of it.</p>
+            <div class="mini plan-cmp" aria-hidden="true">
+              <div class="lbl"><span>Recipe</span><b class="num">13:52</b></div>
+              <div class="solid"></div>
+              <div class="lbl var"><span>Variation</span><b class="num">14:52 · +1:00</b></div>
+              <div class="dash"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--
+      SCREENSHOTS
+      Drop JPEGs into shots/ with exactly these names (see shots/README.md) and they appear
+      here on their own; the section stays hidden while none of them exist.
+    -->
+    <section id="screens" data-shots-section hidden>
+      <div class="wrap">
+        <div class="section-head"><h2>On every screen you cook with</h2></div>
+        <div class="shots">
+          <figure><img data-shot src="shots/01-cook.jpg" alt="Cooking: total time, time since the last notch, the bar of stages and the Notch button"><figcaption>Cook</figcaption></figure>
+          <figure><img data-shot src="shots/02-review.jpg" alt="Review: named stages, photos pinned to moments, a comment"><figcaption>Review</figcaption></figure>
+          <figure><img data-shot src="shots/03-recipe.jpg" alt="Recipe: stages from the reference cook and the list of cooks"><figcaption>Recipe</figcaption></figure>
+          <figure><img data-shot src="shots/04-plan.jpg" alt="Cook from recipe: the plan line and a countdown for the current stage"><figcaption>Cook from recipe</figcaption></figure>
+          <figure><img data-shot src="shots/05-variation.jpg" alt="Variation: new stage lengths beside the original recipe"><figcaption>Variation</figcaption></figure>
+          <figure><img data-shot src="shots/06-watch.jpg" alt="Apple Watch: a recipe counting down on a ring"><figcaption>Apple Watch</figcaption></figure>
+          <figure><img data-shot src="shots/07-ipad.jpg" alt="iPad: the cook in large numbers, readable from across the kitchen"><figcaption>iPad</figcaption></figure>
+          <figure><img data-shot src="shots/08-lock-screen.jpg" alt="Lock Screen: the Live Activity with the Notch button"><figcaption>Lock Screen</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Made for hands in the kitchen</h2>
+          <p>Big targets, big numbers, and nothing to type while you cook.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M10 2h4"/></svg>
+            <h3>Two numbers, always</h3>
+            <p>Total time large enough to read across the kitchen, time since the last notch dimmer underneath. The digits roll from one to the next.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="9" width="19" height="6" rx="3"/><path d="M8 9v6M12 9v6M16 6v12"/></svg>
+            <h3>A bar that keeps proportion</h3>
+            <p>Each notch adds a tick, and the stages share one bar by how long they took — so you see the shape of the cook at a glance.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/><path d="M12 8v4l-2 2"/></svg>
+            <h3>Tapped a little late?</h3>
+            <p>For five seconds after a notch, move it back by 5 or 10 seconds, or undo it. On Apple Watch, turn the Digital Crown.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h1.8l1.4-2h6.6l1.4 2h1.8A2.5 2.5 0 0 1 21 8.5v9A2.5 2.5 0 0 1 18.5 20h-13A2.5 2.5 0 0 1 3 17.5z"/><circle cx="12" cy="12.5" r="3.6"/></svg>
+            <h3>Photos pinned to moments</h3>
+            <p>Take a photo mid-cook and it lands at the second it was taken. Add the finished dish now or later, from the camera or your library.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h10l3 3v15H6z"/><path d="M9 9h7M9 13h7M9 17h4"/></svg>
+            <h3>Recipes from real cooks</h3>
+            <p>A recipe takes its stages from a reference cook — the one you choose, or the latest until you do. Every cook of the recipe stays in its history.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 12h7"/><path d="M10 12h11" stroke-width="3.4"/><path d="M15 8v8"/></svg>
+            <h3>Cook from recipe</h3>
+            <p>A countdown for every stage. On iPhone the plan line gives the current stage half the width; run over, and the expected end slides back while stripes show the extra time.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 9h18"/><path d="M3 15h18" stroke-dasharray="3 3"/><path d="M17 12l3 3-3 3"/></svg>
+            <h3>Variations keep the original</h3>
+            <p>Pick a stage and drag its end. The recipe stays a solid line, the variation a blue dashed one. Keep the total time if you like — then the next stage takes up the difference.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="12" height="14" rx="4"/><path d="M9 5l1-3h4l1 3M9 19l1 3h4l1-3M18 10h1.5"/></svg>
+            <h3>Apple Watch on your wrist</h3>
+            <p>A big Notch button, Double Tap on Series 9 and later and Ultra 2, the Action button on Ultra. Recipes count down on a ring or a line — your pick in Settings.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2.5"/><path d="M9 21h6M12 17v4"/></svg>
+            <h3>iPad on the stand</h3>
+            <p>The same cook in numbers you can read from across the kitchen. A dark theme for the stove, or a warm light one — the orange stays.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><rect x="8.5" y="12" width="7" height="4" rx="1.5"/></svg>
+            <h3>Live Activity</h3>
+            <p>Total time, time since the last notch and a Notch button on the Lock Screen — mark a stage without unlocking.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>
+            <h3>“Siri, pause”</h3>
+            <p>Pause by voice on any of your devices when your hands are full. On iPhone and iPad there is a Pause button in the header too.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.3 9.6 4.2 4.2 0 0 0 7 18z"/><path d="M10 14l2-2 2 2M12 12v4"/></svg>
+            <h3>One cook, all your devices</h3>
+            <p>Start on the watch, follow on the iPad. Cooks and recipes sync through your own iCloud, and everything works offline.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy-note">
+      <div class="wrap">
+        <div class="privacy-band">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-3 8-7 9.5-4-1.5-7-5.1-7-9.5V6z"/><path d="M9 12l2 2 4-4"/></svg>
+          <div>
+            <h2>Your cooks stay yours</h2>
+            <p>No account needed. Your cooks, recipes, comments and photos are stored on your device and in your own private iCloud database. Anonymous usage statistics are sent only if you agree on the first launch, and you can switch them off in Settings at any time. <a href="privacy.html">Privacy Policy</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <nav aria-label="Footer">
+        <a href="./">Home</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="mailto:kozlovskyaid@icloud.com">kozlovskyaid@icloud.com</a>
+      </nav>
+      <span class="copy">© 2026 Andrew Kozlowskiy</span>
+    </div>
+  </footer>
+
+  <script src="demo.js"></script>
+</body>
+</html>
