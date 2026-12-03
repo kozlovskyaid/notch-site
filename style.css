@@ -131,7 +131,7 @@ img { max-width: 100%; display: block; }
 .ph-title b { display: block; font-size: 15px; font-weight: 600; white-space: nowrap; }
 .ph-title span { display: block; font-size: 12px; color: #9A9AA0; white-space: nowrap; }
 .bar { margin-top: 18px; position: relative; height: 22px; }
-.bar-track { position: absolute; left: 0; right: 0; top: 9px; height: 8px; display: flex; gap: 2px; border-radius: 4px; overflow: hidden; }
+.bar-track { position: absolute; left: 0; right: 0; top: 11.5px; height: 3px; display: flex; gap: 2px; border-radius: 1.5px; overflow: hidden; }
 .bar-track i { display: block; min-width: 2px; flex: 1 0 0; transition: flex-grow 0.6s cubic-bezier(0.65, 0, 0.35, 1); }
 .pin { position: absolute; top: 0; width: 6px; height: 6px; margin-left: -3px; border-radius: 3px; background: #F5F5F2; }
 .bar-meta { display: flex; justify-content: space-between; font-size: 12px; color: #8E8E94; margin-top: 4px; }

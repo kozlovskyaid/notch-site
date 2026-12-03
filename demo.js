@@ -70,9 +70,6 @@
     P.toastKind = kind;
     P.toastUntil = Date.now() + ms;
     q(phone, '[data-toast-text]').textContent = text;
-    var isMark = kind === 'mark';
-    q(phone, '[data-back="5"]').style.display = isMark ? '' : 'none';
-    q(phone, '[data-back="10"]').style.display = isMark ? '' : 'none';
     q(phone, '[data-toast]').classList.add('show');
   }
 
@@ -162,15 +159,6 @@
       if (P.running) { P.running = false; P.pausedAt = now; }
       else { P.running = true; P.start += now - P.pausedAt; }
       renderPhone();
-    });
-    Array.prototype.forEach.call(phone.querySelectorAll('[data-back]'), function (b) {
-      b.addEventListener('click', function () {
-        var d = parseInt(b.getAttribute('data-back'), 10), ms = P.marks, k = ms.length - 1;
-        if (k < 1) return;
-        ms[k] = Math.max(ms[k - 1] + 1, ms[k] - d);
-        showToast('Stage ' + (k + 1) + ' → ' + fmt(ms[k]), 'mark', 5000);
-        renderPhone();
-      });
     });
     q(phone, '[data-undo]').addEventListener('click', function () {
       if (P.toastKind === 'mark' && P.marks.length > 1) P.marks.pop();
