@@ -239,7 +239,7 @@ section { padding: 64px 0; }
 .step h3 { font-size: 20px; letter-spacing: -0.01em; margin-bottom: 8px; }
 .step p { color: var(--muted); }
 .mini { margin-top: 18px; }
-.mini-bar { display: flex; gap: 2px; height: 10px; border-radius: 5px; overflow: hidden; }
+.mini-bar { display: flex; gap: 2px; height: 3px; border-radius: 1.5px; overflow: hidden; } /* the app's thin bar since build 5 */
 .mini-bar i { display: block; }
 .mini-cap { margin-top: 8px; display: flex; justify-content: space-between; font-size: 13px; color: var(--tertiary); }
 .plan-cmp { display: grid; gap: 8px; }
